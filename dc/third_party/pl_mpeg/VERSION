@@ -1,0 +1,6 @@
+24b588bd6a63e8dae58b45c030a2018c381a31ab
+EMI-DC : table PLM_VIDEO_PICTURE_RATE completee (codes 9-13 : 15, 5, 10, 12, 15 i/s, comme ffmpeg -strict -1)
+EMI-DC : un seul tampon display interne (frames_data = 4 x taille d'image), le lecteur fournit le sien (dcPlmSetTarget)
+EMI-DC : images B sautees a la demande (dc_skip_b, dcPlmSetSkipB)
+EMI-DC : table de saturation elargie (-1024..1279), l'originale etait depassee (lecture hors table)
+EMI-DC : plm_buffer_next_start_code par portions contigues (pointeur local)

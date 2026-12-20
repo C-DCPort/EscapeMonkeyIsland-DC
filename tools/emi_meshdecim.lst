@@ -1,0 +1,8 @@
+# Maillages alleges dans dcraw.m4b (tools/emi_meshdecim.py, appele par tools/emi_dcraw.py).
+# Une ligne par regle : motif (nom du membre ou seulement le nom du fichier, sans casse) puis part des triangles gardee.
+# Premiere regle qui correspond. Rebuild : dcraw.m4b est refaite si ce fichier ou l'outil change.
+#
+# Singes (mk1.mesh, squelette mk1.skl de 131 os) : 16 au village de l'ile aux singes, chacun avec sa copie des sommets.
+mk[0-9]*.meshb     0.5
+# Habits des singes du village (journal 021 : x6 chacun, 258 a 367 Ko par modele, ~1,7 Mo en tout)
+monkey_*.meshb     0.5
